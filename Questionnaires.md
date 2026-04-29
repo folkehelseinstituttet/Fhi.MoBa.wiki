@@ -50,12 +50,12 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 
 ### Q1, Questionnaire 1 (around week 17 of pregnancy) 
 Distributed to mother 3 weeks before Ultrasound appointment. See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q1.pdf) and `Q1_changes.pdf (in Norwegian:SKJEMA_1_endringer.pdf, Skjema1_Endringer_bilder.pdf)` for a description of changes between Versions. 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 1A | [Skjema1A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2.564 |
-| 1B | [Skjema1B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.399 |
-| 1C/D* | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 54.116 |
-| 1E | [Skjema1E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 25.072 |
+| 1A | [Skjema1A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2536 |
+| 1B | [Skjema1B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.161 |
+| 1C/D* | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 53.629|
+| 1E | [Skjema1E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 24.966 |
 
 _*Only minor changes in question formulation_
 
@@ -73,72 +73,72 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler
 ### Q3, Questionnaire 3 (around week 30 of pregnancy) 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q3.pdf) and Q3_changes.pdf (in Norwegian:SKJEMA_3_endringer.pdf, SKJEMA_3_endringer_bilder.pdf) for a description of changes between Versions. 
 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 3A | [Skjema3A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3A.pdf) | | | | 01.2000 - 07.2001 | 4.454 |
-| 3B | [Skjema3B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3B.pdf) | | | | 08.2001 - 11.2001 | 864 |
-| 3C/D* | [Skjema3C/D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3C.pdf) | [Questionnaire3C/D.pdf](PDF/MoBaQuestionnaires/English/Q3C.pdf) | [Questionnaire3C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q3C_annotated_English.pdf) | [Skjema3C/D.pdf](PDF/MoBaQuestionnaires/withDef/3CD_def.pdf) | 11.2001 - 01.2007 | 62.966 |
-| 3E | [Skjema3E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3E.pdf) | | | [Skjema3E.pdf](PDF/MoBaQuestionnaires/withDef/3E_def.pdf) | 01.2007 - 04.2009 | 25.872 |
+| 3A | [Skjema3A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3A.pdf) | | | | 01.2000 - 07.2001 | 4.409 |
+| 3B | [Skjema3B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3B.pdf) | | | | 08.2001 - 11.2001 | 859 |
+| 3C/D* | [Skjema3C/D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3C.pdf) | [Questionnaire3C/D.pdf](PDF/MoBaQuestionnaires/English/Q3C.pdf) | [Questionnaire3C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q3C_annotated_English.pdf) | [Skjema3C/D.pdf](PDF/MoBaQuestionnaires/withDef/3CD_def.pdf) | 11.2001 - 01.2007 | 62.372 |
+| 3E | [Skjema3E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema3E.pdf) | | | [Skjema3E.pdf](PDF/MoBaQuestionnaires/withDef/3E_def.pdf) | 01.2007 - 04.2009 | 25.753 |
 
 _*Only minor changes in question formulation_
 
 ### Q4, Questionnaire 4 (6 months) 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q4.pdf) and Q4_changes.pdf (in Norwegian:SKJEMA_4_endringer.pdf, SKJEMA_4_endringer_bilder.pdf) for a description of changes between Versions. 
 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 4A | [Skjema4A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4A.pdf) | | | | 08.2000 - 10.2002 | 7.951 |
-| 4B/C/D/E* | [Skjema4B/C/D/E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4B.pdf) | | | [Skjema4B/C/D/E.pdf](PDF/MoBaQuestionnaires/withDef/4BCDE_def.pdf) | 11.2002 - 01.2006 | 34.478 |
-| 4F | [Skjema4F.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4F.pdf) | | | [Skjema4F.pdf](PDF/MoBaQuestionnaires/withDef/4F.pdf) | 01.2006 - 02.2007 | 14.675 |
-| 4G | [Skjema4G.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4G.pdf) | [Questionnaire4G.pdf](PDF/MoBaQuestionnaires/English/Q4G.pdf) | [Questionnaire4G.pdf](PDF/MoBaQuestionnaires/Annotated/Q4G_annotated_English.pdf) | [Skjema4G.pdf](PDF/MoBaQuestionnaires/withDef/4G_def.pdf) | 02.2007 - 12.2007 | 11.989 |
-| 4H | [Skjema4H.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4H.pdf) | | | [Skjema4H.pdf](PDF/MoBaQuestionnaires/withDef/4H_def.pdf) | 12.2007 - 02.2010 | 20.562 |
+| 4A | [Skjema4A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4A.pdf) | | | | 08.2000 - 10.2002 | 7.873 |
+| 4B/C/D/E* | [Skjema4B/C/D/E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4B.pdf) | | | [Skjema4B/C/D/E.pdf](PDF/MoBaQuestionnaires/withDef/4BCDE_def.pdf) | 11.2002 - 01.2006 | 34.110 |
+| 4F | [Skjema4F.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4F.pdf) | | | [Skjema4F.pdf](PDF/MoBaQuestionnaires/withDef/4F.pdf) | 01.2006 - 02.2007 | 14.568 |
+| 4G | [Skjema4G.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4G.pdf) | [Questionnaire4G.pdf](PDF/MoBaQuestionnaires/English/Q4G.pdf) | [Questionnaire4G.pdf](PDF/MoBaQuestionnaires/Annotated/Q4G_annotated_English.pdf) | [Skjema4G.pdf](PDF/MoBaQuestionnaires/withDef/4G_def.pdf) | 02.2007 - 12.2007 | 11.889 |
+| 4H | [Skjema4H.pdf](PDF/MoBaQuestionnaires/noDef/Skjema4H.pdf) | | | [Skjema4H.pdf](PDF/MoBaQuestionnaires/withDef/4H_def.pdf) | 12.2007 - 02.2010 | 20.484 |
 
 _*Only minor changes in question formulation_
 
 ### Q5, Questionnaire 5 (18 months) 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q5.pdf) and Q5_changes.pdf (in Norwegian:SKJEMA_5_endringer.pdf, SKJEMA_5_endringer_bilder.pdf) for a description of changes between Versions. 
 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 5A | [Skjema5A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5A.pdf) | | | [Skjema5A.pdf](PDF/MoBaQuestionnaires/withDef/5A_def.pdf) | 12.2001 - 07.2003 | 5.007 |
-| 5B | [Skjema5B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5B.pdf) | | | [Skjema5B.pdf](PDF/MoBaQuestionnaires/withDef/5B_def.pdf) | 07.2003 - 03.2005 | 13.008 |
-| 5C | [Skjema5C.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5C.pdf) | | | [Skjema5C.pdf](PDF/MoBaQuestionnaires/withDef/5C_def.pdf) | 03.2005 - 06.2007 | 23.635 |
-| 5D | [Skjema5D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5D.pdf) | [Questionnaire5D.pdf](PDF/MoBaQuestionnaires/English/Q5D.pdf) | [Questionnaire5D.pdf](PDF/MoBaQuestionnaires/Annotated/Q5D_annotated_English.pdf) | [Skjema5D.pdf](PDF/MoBaQuestionnaires/withDef/5D_def.pdf) | 06.2007 - 12.2008 | 17.395 |
-| 5E | [Skjema5E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5E.pdf) | | | [Skjema5E.pdf](PDF/MoBaQuestionnaires/withDef/5E_def.pdf) | 12.2008 -01.2011 | 17.359 |
+| 5A | [Skjema5A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5A.pdf) | | | [Skjema5A.pdf](PDF/MoBaQuestionnaires/withDef/5A_def.pdf) | 12.2001 - 07.2003 | 4.955 |
+| 5B | [Skjema5B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5B.pdf) | | | [Skjema5B.pdf](PDF/MoBaQuestionnaires/withDef/5B_def.pdf) | 07.2003 - 03.2005 | 12.866 |
+| 5C | [Skjema5C.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5C.pdf) | | | [Skjema5C.pdf](PDF/MoBaQuestionnaires/withDef/5C_def.pdf) | 03.2005 - 06.2007 | 23.417 |
+| 5D | [Skjema5D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5D.pdf) | [Questionnaire5D.pdf](PDF/MoBaQuestionnaires/English/Q5D.pdf) | [Questionnaire5D.pdf](PDF/MoBaQuestionnaires/Annotated/Q5D_annotated_English.pdf) | [Skjema5D.pdf](PDF/MoBaQuestionnaires/withDef/5D_def.pdf) | 06.2007 - 12.2008 | 17.252 |
+| 5E | [Skjema5E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5E.pdf) | | | [Skjema5E.pdf](PDF/MoBaQuestionnaires/withDef/5E_def.pdf) | 12.2008 -01.2011 | 17.292 |
 
 ### Q6, Questionnaire 6 (3 years) 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q6.pdf) and Q6_changes.pdf (in Norwegian:SKJEMA_6_endringer.pdf, SKJEMA_6_endringer_bilder.pdf) for a description of changes between Versions. 
 
 | Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 6A | [Skjema6A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6A.pdf) | | | [Skjema6A.pdf](PDF/MoBaQuestionnaires/withDef/6A_def.pdf) | 11.2004 - 03.2005 | 1.238 |
-| 6B | [Skjema6B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6B.pdf) | | | [Skjema6B.pdf](PDF/MoBaQuestionnaires/withDef/6B_def.pdf) | 04.2005 - 04.2006 | 7.014 |
-| 6C | [Skjema6C.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6C.pdf) | [Questionnaire6C.pdf](PDF/MoBaQuestionnaires/English/Q6C.pdf) | [Questionnaire6C.pdf](PDF/MoBaQuestionnaires/Annotated/Q6C_annotated_English.pdf) | [Skjema6C.pdf](PDF/MoBaQuestionnaires/withDef/6C_def.pdf) | 04.2006 - 07.2010 | 33.712 |
-| 6D | [Skjema6D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6D.pdf) | | | [Skjema6D.pdf](PDF/MoBaQuestionnaires/withDef/6D_def.pdf) | 06.2010 - 07.2012 | 10.980 |
+| 6A | [Skjema6A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6A.pdf) | | | [Skjema6A.pdf](PDF/MoBaQuestionnaires/withDef/6A_def.pdf) | 11.2004 - 03.2005 | 1.230 |
+| 6B | [Skjema6B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6B.pdf) | | | [Skjema6B.pdf](PDF/MoBaQuestionnaires/withDef/6B_def.pdf) | 04.2005 - 04.2006 | 6.947 |
+| 6C | [Skjema6C.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6C.pdf) | [Questionnaire6C.pdf](PDF/MoBaQuestionnaires/English/Q6C.pdf) | [Questionnaire6C.pdf](PDF/MoBaQuestionnaires/Annotated/Q6C_annotated_English.pdf) | [Skjema6C.pdf](PDF/MoBaQuestionnaires/withDef/6C_def.pdf) | 04.2006 - 07.2010 | 33.410 |
+| 6D | [Skjema6D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6D.pdf) | | | [Skjema6D.pdf](PDF/MoBaQuestionnaires/withDef/6D_def.pdf) | 06.2010 - 07.2012 | 10.946 |
 | 6-1* | [Skjema6-1.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6-1.pdf) | | | | 06.2006 | Not included |
-| 6-2* | [Skjema6-2.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6-2.pdf) | | | [Skjema6-2.pdf](PDF/MoBaQuestionnaires/withDef/62.pdf) | 06.2006 & 12.2006 | 740 |
+| 6-2* | [Skjema6-2.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6-2.pdf) | | | [Skjema6-2.pdf](PDF/MoBaQuestionnaires/withDef/62.pdf) | 06.2006 & 12.2006 | 734 |
 | 6-3* | [Skjema6-3.pdf](PDF/MoBaQuestionnaires/noDef/Skjema6-3.pdf) | | | | 12.2006 & 06.2007 | Not included |
-| 6 Web (identical to C) | | | | | 02.2007 - 12.2011 | 5.154 |
+| 6 Web (identical to C) | | | | | 02.2007 - 12.2011 | 5.121 |
 
 _*A pilot study dividing questionnaire 6 into 3 parts and sent out as the child turned 2.5, 3 and 3.5 years. 6-2 was the questionnaire send out when the child was 3 years old._
 
 ### Q5Y, Questionnaire 5 years 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q-5year.pdf) and Q5year_changes.pdf (in Norwegian: SKJEMA_5aar_endringer.pdf) for a description of changes between Versions. 
 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 5years A | [Skjema5aarA.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5aarA.pdf) | | | [Skjema5aarA.pdf](PDF/MoBaQuestionnaires/withDef/5aarA_def.pdf) | 02.2010 - 12.2011 | 14.871 |
-| 5years B | [Skjema5aarB.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5aarB.pdf) | [Questionnaire5yB.pdf](PDF/MoBaQuestionnaires/English/Q5yB.pdf) | | [Skjema5aarB.pdf](PDF/MoBaQuestionnaires/withDef/5aarB_def.pdf) | 05.2011 - 07.2014 | 26.746 |
+| 5years A | [Skjema5aarA.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5aarA.pdf) | | | [Skjema5aarA.pdf](PDF/MoBaQuestionnaires/withDef/5aarA_def.pdf) | 02.2010 - 12.2011 | 14.743 |
+| 5years B | [Skjema5aarB.pdf](PDF/MoBaQuestionnaires/noDef/Skjema5aarB.pdf) | [Questionnaire5yB.pdf](PDF/MoBaQuestionnaires/English/Q5yB.pdf) | | [Skjema5aarB.pdf](PDF/MoBaQuestionnaires/withDef/5aarB_def.pdf) | 05.2011 - 07.2014 | 26.619 |
 
 ### Q7Y, Questionnaire 7 years 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-dokumentasjon-q_7y_2016.pdf) and Q7years_changes.pdf (in Norwegian: SKJEMA_7_endringer.pdf) for a description of changes between Versions. 
 
-| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
+| Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 7years A | [Skjema7aarA.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarA.pdf) | | | [Skjema7aarA.pdf](PDF/MoBaQuestionnaires/withDef/7aarA_def.pdf) | 03.2008 - 08.2008 | 2053 |
-| 7years B | [Skjema7aarB.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarB.pdf) | | | [Skjema7aarB.pdf](PDF/MoBaQuestionnaires/withDef/7aarB_def.pdf) | 10.2009 - 02.2010 | 4.783 |
-| 7years C | [Skjema7aarC.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarC.pdf) | [Questionnaire7yC.pdf](PDF/MoBaQuestionnaires/English/Q7yC.pdf) | | [Skjema7aarC.pdf](PDF/MoBaQuestionnaires/withDef/7aarC_def.pdf) | 04.2010 - 07.2016 | 47.270 |
-| 7years Web (identical to C) | | | | | 09.2010 - 10.2011 | 671 |
+| 7years A | [Skjema7aarA.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarA.pdf) | | | [Skjema7aarA.pdf](PDF/MoBaQuestionnaires/withDef/7aarA_def.pdf) | 03.2008 - 08.2008 | 2.028 |
+| 7years B | [Skjema7aarB.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarB.pdf) | | | [Skjema7aarB.pdf](PDF/MoBaQuestionnaires/withDef/7aarB_def.pdf) | 10.2009 - 02.2010 | 4.741 |
+| 7years C | [Skjema7aarC.pdf](PDF/MoBaQuestionnaires/noDef/Skjema7aarC.pdf) | [Questionnaire7yC.pdf](PDF/MoBaQuestionnaires/English/Q7yC.pdf) | | [Skjema7aarC.pdf](PDF/MoBaQuestionnaires/withDef/7aarC_def.pdf) | 04.2010 - 07.2016 | 46.963 |
+| 7years Web (identical to C) | | | | | 09.2010 - 10.2011 | 667 |
 
 ### Q8Y, Questionnaire 8 years 
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q-8year.pdf) and SKJEMA_8_endringer.pdf (only in Norwegian) for a description of changes between Versions. 
@@ -156,7 +156,7 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 
 | Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| A - Father | Far2.pdf | | | Far2.pdf | 12.2015 - 09.2016 | 29.345 |
+| A - Father | [Far2.pdf] | | | Far2.pdf | 12.2015 - 09.2016 | 29.345 |
 | A - Child | Far2_Om_Barnet.pdf | | | Far2_Om_Barnet.pdf | 12.2015 - 09.2016 | 34.910 |
  
 
@@ -165,7 +165,7 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 
 | Version | Original | Period of use | Number of responses in file  per 21.06.2022 |
 | -- | -- | -- | -- | 
-| H | -- | -- | 28343|
+| H | [Q-Youth diet]((PDF/MoBaQuestionnaires/noDef/))| -- | 28.242|
 | HBM | -- | -- | 13569 |
 | HNN | -- | -- | 1197 |
 | P | -- | -- | 405 |
@@ -174,39 +174,39 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
  ### 18-Year Questionnaire: 
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation-18-year_.pdf). 
 
-| Version | Original | Period of use | Number of responses in file per 01.08.2023 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
-| A | -- | -- | 4966|
-| B | -- | -- | 2308 |
+| A | -- | -- | 4.956|
+| B | [18-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/18-årsskjema MoBa.pdf) | -- | 2.307 |
 
  
 ### 19-years Questionnaire
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_19ar_versjonb_ny.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 09.03.2026 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 6408 |
-| B | -- | -- | 4241 |
-| C | -- | -- | 3665 |
+| A | -- | -- | 6.402 |
+| B | [19-Year Questionnaire, ver.B](\PDF\MoBaQuestionnaires\noDef\19-årsskjema B.pdf) | -- | 4.237 |
+| C | [19-Year Questionnaire, ver.C](\PDF\MoBaQuestionnaires\noDef\19-årsskjema versjon C.pdf | -- | 3.662 |
 
 
 ### 20-years Questionnaire 
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_20ar_versjonab.pdf). 
 
-| Version | Original | Period of use | Number of responses in file per 08.01.2025 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
 | A | -- | -- | 957 |
-| B | -- | -- | 8337 |
+| B | -- | -- | 8.327 |
 
 
 ### 45 år mor
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument_documentation_women_45years.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 19.05.2023 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 705 |
-| BBM | -- | -- | 23286 |
-| BNN | -- | -- | 1869 |
+| A | -- | -- | 699 |
+| BBM | -- | -- | 23226 |
+| BNN | -- | -- | 1864 |
 
 
 ### 45 år far
