@@ -10,7 +10,26 @@
     - _[1.8. Q5Y, Questionnaire 5 years](#q5y-questionnaire-5-years)_
     - _[1.9. Q7Y, Questionnaire 7 years](#q7y-questionnaire-7-years)_
     - _[1.10. Q8Y, Questionnaire 8 years](#q8y-questionnaire-8-years)_
-    - _[1.15. QF2, Father's questionnaire no. 2](#qf2-fathers-questionnaire-no-2)_
+    - _[1.11. QF2, Father's questionnaire no. 2](#qf2-fathers-questionnaire-no-2)_
+    - _[1.12. Q-Youth-diet, Youth Diet questionnaire](#youth-diet-questionnaire--q-youth-diet)_
+    - _[1.13. 18-Year Questionnaire](#18-year-questionnaire)_
+    - _[1.14. 19 år](#19-år)_
+    - _[1.15. 20-years Questionnaire](#20-years-questionnaire)_
+    - _[1.16. 45 år mor](#45-år-mor)_
+    - _[1.17. 45 år far](#45-år-far)_
+    - _[1.18. Women's Fertility Clinical Questionnaire](#womens-fertility-clinical-questionnaire)_
+    - _[1.19. Women's Fertility Participation Questionnaire](#womens-fertility-participation-questionnaire)_
+    - _[1.20. Young women's health and fertility and Young men's health and fertility Participation Ques](#young-womens-health-and-fertility-and-young-mens-health-and-fertility-participation-ques)_
+    - _[1.21. Young women's health and fertility Clinical form](#young-womens-health-and-fertility-clinical-form)_
+    - _[1.22. Young men's health and fertility Clinical form](#young-mens-health-and-fertility-clinical-form)_
+    - _[1.23. Helse og svangerskap](#helse-og-svangerskap)_
+    - _[1.24. Memoro - Complex Reaction Time](#memoro---complex-reaction-time)_
+    - _[1.25. Memoro - Digit Span Backward test](#memoro---digit-span-backward-test)_
+    - _[1.26. Memoro - Digit-Symbol Coding test](#memoro---matrix-test)_
+    - _[1.27. Memoro - Matrix test](#memoro---matrix-test)_
+    - _[1.28. Memoro - Object Location Memory](#memoro---object-location-memory)_
+    - _[1.29. Questionnaire on Influenza and Vaccination - Child](#questionnaire-on-influenza-and-vaccination---child)_
+    - _[1.30. Questionnaire on Influenza and Vaccination - Mother](#questionnaire-on-influenza-and-vaccination---mother)_
 
 ## Versions 
 There are several versions of each questionnaire. The original questionnaires can be found for all versions in the tables below. The tables also contain: 
@@ -141,26 +160,183 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 | A - Child | Far2_Om_Barnet.pdf | | | Far2_Om_Barnet.pdf | 12.2015 - 09.2016 | 34.910 |
  
 
+### Youth Diet questionnaire / Q-Youth Diet
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q-youth-diet.pdf). 
 
+| Version | Original | Period of use | Number of responses in file  per 21.06.2022 |
+| -- | -- | -- | -- | 
+| H | -- | -- | 28343|
+| HBM | -- | -- | 13569 |
+| HNN | -- | -- | 1197 |
+| P | -- | -- | 405 |
+
+
+ ### 18-Year Questionnaire: 
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation-18-year_.pdf). 
+
+| Version | Original | Period of use | Number of responses in file per 01.08.2023 |
+| -- | -- | -- | -- | 
+| A | -- | -- | 4966|
+| B | -- | -- | 2308 |
 
  
+### 19-years Questionnaire
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_19ar_versjonb_ny.pdf).
 
- 
-
-
-
-
-
-
-
-
+| Version | Original | Period of use | Number of responses in file per 09.03.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 6408 |
+| B | -- | -- | 4241 |
+| C | -- | -- | 3665 |
 
 
+### 20-years Questionnaire 
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_20ar_versjonab.pdf). 
+
+| Version | Original | Period of use | Number of responses in file per 08.01.2025 |
+| -- | -- | -- | -- | 
+| A | -- | -- | 957 |
+| B | -- | -- | 8337 |
+
+
+### 45 år mor
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument_documentation_women_45years.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 19.05.2023 |
+| -- | -- | -- | -- |
+| A | -- | -- | 705 |
+| BBM | -- | -- | 23286 |
+| BNN | -- | -- | 1869 |
+
+
+### 45 år far
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument_documentation_men_45years.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 19.05.2023 |
+| -- | -- | -- | -- |
+| A | -- | -- | 519 |
+| BBM | -- | -- | 14694 |
+| BNN | -- | -- | 1076 |
+
+
+### Women's Fertility Clinical Questionnaire
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation_klinikkskjema_versjonerabc_.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 28.08.2025 |
+| -- | -- | -- | -- |
+| A | -- | -- | 90 |
+| B | -- | -- | 244 |
+| C | -- | -- | 151 |
+
+
+### Women's Fertility Participation Questionnaire
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_deltakerskjema_wf_versjonab.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 14.10.2024 |
+| -- | -- | -- | -- |
+| A | -- | -- | 91 |
+| B | -- | -- | 218 |
+| C | -- | -- | 182 |
+
+
+### Young women's health and fertility and Young men's health and fertility Participation Ques
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/ferdig_deltagerskjema_instrument-documentation.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 08.01.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 898 |
+
+
+### Young women's health and fertility Clinical form
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_ukf_klinikkskjema_v2a2b2c.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 22.12.2025 |
+| -- | -- | -- | -- |
+| A | -- | -- | 107 |
+| B | -- | -- | 133 |
+| C | -- | -- | 199 |
+| D | -- | -- | 43 |
+
+
+### Young men's health and fertility Clinical form
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/id_umf_klinikkskjema_v2a2b2c_maat.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 18.12.2025 |
+| -- | -- | -- | -- |
+| A | -- | -- | 38 |
+| B | -- | -- | 85 |
+| C | -- | -- | 238 |
+
+
+### Helse og svangerskap
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_helse_og_svangerskap.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 05.11.2025 |
+| -- | -- | -- | -- |
+| 19_A | -- | -- | 7 |
+| 20_A | -- | -- | 54 |
+| UH_A | -- | -- | 48 |
+
+
+### Memoro - Complex Reaction Time
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/info-til-forskere/malinstrument_moba_fhi_complexreactiontime.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 10.04.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 39796 |
+
+
+### Memoro - Digit Span Backward test
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/info-til-forskere/malinstrument_moba_fhi_digitspanbackwards.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 09.04.2026 |
+| -- | -- | -- | -- |
+| 1 | -- | -- | 8181 |
+| 2 | -- | -- | 141 |
+| 6 | -- | -- | 5 |
+| 8 | -- | -- | 24233 |
+| 9 | -- | -- | 13063 |
+
+
+### Memoro - Digit-Symbol Coding test
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/info-til-forskere/malinstrument_moba_fhi_digitsymbolcoding.pdf)
+
+| Version | Original | Period of use | Number of responses in file per 09.04.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 39743 |
+
+
+### Memoro - Matrix test
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/info-til-forskere/malinstrument_moba_fhi_matrix.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 09.04.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 37072 |
+
+
+### Memoro - Object Location Memory
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/info-til-forskere/malinstrument_moba_fhi_objloc.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 09.04.2026 |
+| -- | -- | -- | -- |
+| A | -- | -- | 50740 |
 
 
 
+### Questionnaire on Influenza and Vaccination - Child
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/sporreskjemaer/sporreskjema-om-influensa-og-vaksine-barn-papirversjon.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 29.03.2019 |
+| -- | -- | -- | -- |
+| A | -- | -- | 15041 |
 
 
+### Questionnaire on Influenza and Vaccination - Mother
+See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/sporreskjemaer/sporreskjema-om-influensa-og-vaksine-mor-papirversjon.pdf).
+
+| Version | Original | Period of use | Number of responses in file per 29.03.2019 |
+| -- | -- | -- | -- |
+| A | -- | -- | 12287 |
 
 
 
