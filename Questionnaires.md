@@ -52,10 +52,10 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 Distributed to mother 3 weeks before Ultrasound appointment. See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q1.pdf) and `Q1_changes.pdf (in Norwegian:SKJEMA_1_endringer.pdf, Skjema1_Endringer_bilder.pdf)` for a description of changes between Versions. 
 | Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 1A | [Skjema1A.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2536 |
-| 1B | [Skjema1B.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.161 |
-| 1C/D* | [Skjema1C/D.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 53.629|
-| 1E | [Skjema1E.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 24.966 |
+| 1A | [Skjema1A.pdf](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2536 |
+| 1B | [Skjema1B.pdf](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.161 |
+| 1C/D* | [Skjema1C/D.pdf](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 53.629|
+| 1E | [Skjema1E.pdf](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 24.966 |
 
 _*Only minor changes in question formulation_
 
