@@ -186,8 +186,8 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 6.402 |
-| B | [19-Year Questionnaire, ver.B](<PDF\MoBaQuestionnaires\noDef\19-årsskjema B.pdf>) | -- | 4.237 |
-| C | [19-Year Questionnaire, ver.C](<PDF\MoBaQuestionnaires\noDef\19-årsskjema versjon C.pdf> | -- | 3.662 |
+| B | [19-Year Questionnaire, ver.B](PDF\MoBaQuestionnaires\noDef\19-årsskjema%20B.pdf) | -- | 4.237 |
+| C | [19-Year Questionnaire, ver.C](PDF\MoBaQuestionnaires\noDef\19-årsskjema%20versjon C.pdf | -- | 3.662 |
 
 
 ### 20-years Questionnaire 
