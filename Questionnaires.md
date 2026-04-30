@@ -187,7 +187,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | -- | -- | -- | -- |
 | A | -- | -- | 6.402 |
 | B | [19-Year Questionnaire, ver.B](PDF/MoBaQuestionnaires/noDef/19-årsskjema%20B.pdf) | -- | 4.237 |
-| C | [19-Year Questionnaire, ver.C](PDF/MoBaQuestionnaires/noDef/19-årsskjema%20versjon%20C.pdf | -- | 3.662 |
+| C | [19-Year Questionnaire, ver.C](PDF/MoBaQuestionnaires/noDef/19-årsskjema%20versjon%20C.pdf) | -- | 3.662 |
 
 
 ### 20-years Questionnaire 
