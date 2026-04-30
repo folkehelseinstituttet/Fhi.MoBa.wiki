@@ -165,7 +165,7 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 
 | Version | Original | Period of use | Number of responses in file  per 21.06.2022 |
 | -- | -- | -- | -- | 
-| H | [Q-Youth diet]((PDF/MoBaQuestionnaires/noDef/))| -- | 28.242|
+| H | [Q-Youth diet](PDF/MoBaQuestionnaires/noDef/) | -- | 28.242|
 | HBM | -- | -- | 13569 |
 | HNN | -- | -- | 1197 |
 | P | -- | -- | 405 |
@@ -177,7 +177,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
 | A | -- | -- | 4.956|
-| B | [18-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/18-årsskjema MoBa.pdf) | -- | 2.307 |
+| B | [18-Year Questionnaire, ver. B](<PDF/MoBaQuestionnaires/noDef/18-årsskjema MoBa.pdf>) | -- | 2.307 |
 
  
 ### 19-years Questionnaire
@@ -186,8 +186,8 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 6.402 |
-| B | [19-Year Questionnaire, ver.B](PDF\MoBaQuestionnaires\noDef\19-årsskjema B.pdf) | -- | 4.237 |
-| C | [19-Year Questionnaire, ver.C](PDF\MoBaQuestionnaires\noDef\19-årsskjema versjon C.pdf | -- | 3.662 |
+| B | [19-Year Questionnaire, ver.B](<PDF\MoBaQuestionnaires\noDef\19-årsskjema B.pdf>) | -- | 4.237 |
+| C | [19-Year Questionnaire, ver.C](<PDF\MoBaQuestionnaires\noDef\19-årsskjema versjon C.pdf> | -- | 3.662 |
 
 
 ### 20-years Questionnaire 
