@@ -42,7 +42,7 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 
 | Version  | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019| 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Father A | [Far A](PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
+| Father A | [Far A](/folkehelseinstituttet/Fhi.MoBa/wiki/Questionnaires/PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
 | Father B/C* | [Far B/C](PDF/MoBaQuestionnaires/noDef/FarC.pdf)  | | | [FarB/C.pdf](PDF/MoBaQuestionnaires/withDef/FarBC_def.pdf) | 06.2001 - 11.2005 | 42.744 | 
 | Father D/E | [Far D/E](PDF/MoBaQuestionnaires/noDef/FarD_FarE.pdf) | [Father D/E.pdf](PDF/MoBaQuestionnaires/English/FatherD.pdf) | [Far D/E.pdf](PDF/MoBaQuestionnaires/Annotated/FATHER_annotated_English.pdf) | [Far D/E.pd](PDF/MoBaQuestionnaires/withDef/FarDE_def.pdf)  | 11.2005 - 01.2009 | 34.498 |  
  
@@ -177,7 +177,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
 | A | -- | -- | 4.956|
-| B | [18-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/18-årsskjema%20MoBa.pdf) | -- | 2.307 |
+| B | [18-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/18aar_skjema_B.pdf) | -- | 2.307 |
 
  
 ### 19-years Questionnaire
@@ -185,9 +185,9 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 6.402 |
-| B | [19-Year Questionnaire, ver.B](PDF/MoBaQuestionnaires/noDef/19-årsskjema%20B.pdf) | -- | 4.237 |
-| C | [19-Year Questionnaire, ver.C](PDF/MoBaQuestionnaires/noDef/19-årsskjema%20versjon%20C.pdf) | -- | 3.662 |
+| A | [19-Year Questionnaire, ver. A](PDF/MoBaQuestionnaires/noDef/19aar_skjema_A.pdf) | -- | 6.402 |
+| B | [19-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/19aar_skjema_B.pdf) | -- | 4.237 |
+| C | [19-Year Questionnaire, ver. C](PDF/MoBaQuestionnaires/noDef/19aar_skjema_C.pdf) | -- | 3.662 |
 
 
 ### 20-years Questionnaire 
@@ -196,7 +196,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
 | A | -- | -- | 957 |
-| B | -- | -- | 8.327 |
+| B | [20-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/20aar_skjema_B.pdf) | -- | 8.327 |
 
 
 ### 45 år mor
@@ -204,7 +204,7 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 699 |
+| A | [45-years Questionnaire, Mother, ver. A](PDF/MoBaQuestionnaires/noDef/45aar_mor.pdf) | -- | 699 |
 | BBM | -- | -- | 23.226 |
 | BNN | -- | -- | 1.864 |
 
@@ -214,7 +214,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 514 |
+| A | [45-years Questionnaire, Father, ver. A](PDF/MoBaQuestionnaires/noDef/45aar_far | -- | 514 |
 | BBM | -- | -- | 14.641 |
 | BNN | -- | -- | 1.072 |
 
@@ -224,7 +224,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 
 | Version | Original | Period of use | Number of responses in file April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 90 |
+| A | [Women's Fertility Clinical Questionnaire]( | -- | 90 |
 | B | -- | -- | 244 |
 | C | -- | -- | 151 |
 
