@@ -177,7 +177,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | 
 | A | -- | -- | 4.956|
-| B | [18-Year Questionnaire, ver. B](<PDF/MoBaQuestionnaires/noDef/18-årsskjema%20MoBa.pdf>) | -- | 2.307 |
+| B | [18-Year Questionnaire, ver. B](PDF/MoBaQuestionnaires/noDef/18-årsskjema%20MoBa.pdf) | -- | 2.307 |
 
  
 ### 19-years Questionnaire
