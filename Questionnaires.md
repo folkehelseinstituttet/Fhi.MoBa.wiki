@@ -42,9 +42,9 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 
 | Version  | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019| 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Father A | [Far A](/folkehelseinstituttet/Fhi.MoBa/wiki/Questionnaires/PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
-| Father B/C* | [Far B/C](PDF/MoBaQuestionnaires/noDef/FarC.pdf)  | | | [FarB/C.pdf](PDF/MoBaQuestionnaires/withDef/FarBC_def.pdf) | 06.2001 - 11.2005 | 42.744 | 
-| Father D/E | [Far D/E](PDF/MoBaQuestionnaires/noDef/FarD_FarE.pdf) | [Father D/E.pdf](PDF/MoBaQuestionnaires/English/FatherD.pdf) | [Far D/E.pdf](PDF/MoBaQuestionnaires/Annotated/FATHER_annotated_English.pdf) | [Far D/E.pd](PDF/MoBaQuestionnaires/withDef/FarDE_def.pdf)  | 11.2005 - 01.2009 | 34.498 |  
+| Father A | [Far A](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
+| Father B/C* | [Far B/C](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarC.pdf)  | | | [FarB/C.pdf](PDF/MoBaQuestionnaires/withDef/FarBC_def.pdf) | 06.2001 - 11.2005 | 42.744 | 
+| Father D/E | [Far D/E](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarD_FarE.pdf) | [Father D/E.pdf](PDF/MoBaQuestionnaires/English/FatherD.pdf) | [Far D/E.pdf](PDF/MoBaQuestionnaires/Annotated/FATHER_annotated_English.pdf) | [Far D/E.pd](PDF/MoBaQuestionnaires/withDef/FarDE_def.pdf)  | 11.2005 - 01.2009 | 34.498 |  
  
  _*Only minor changes in question formulation_
 
@@ -52,10 +52,10 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 Distributed to mother 3 weeks before Ultrasound appointment. See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/instrument-documentation-q1.pdf) and `Q1_changes.pdf (in Norwegian:SKJEMA_1_endringer.pdf, Skjema1_Endringer_bilder.pdf)` for a description of changes between Versions. 
 | Version | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- | -- | -- | -- | 
-| 1A | [Skjema1A.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2536 |
-| 1B | [Skjema1B.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.161 |
-| 1C/D* | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 53.629|
-| 1E | [Skjema1E.pdf](PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 24.966 |
+| 1A | [Skjema1A.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1A.pdf) |  |  | [Skjema1A.pdf](PDF/MoBaQuestionnaires/withDef/1A_def.pdf)  | 06.1999 - 10.2000 | 2536 |
+| 1B | [Skjema1B.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1B.pdf) |  |  | [Skjema1B.pdf](PDF/MoBaQuestionnaires/withDef/1B_def.pdf) | 11.2000 - 03.2003 | 20.161 |
+| 1C/D* | [Skjema1C/D.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1D.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/English/Q1C.pdf) | [Questionnaire1C/D.pdf](PDF/MoBaQuestionnaires/Annotated/Q1C_annotated_English.pdf) | [Skjema1C/D.pdf](PDF/MoBaQuestionnaires/withDef/1CD.pdf) | 03.2003 - 11.2006 | 53.629|
+| 1E | [Skjema1E.pdf](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/Skjema1E.pdf) |  |  | [Skjema1E.pdf](PDF/MoBaQuestionnaires/withDef/1E_def.pdf) | 12.2006 - 01.2009 | 24.966 |
 
 _*Only minor changes in question formulation_
 
@@ -219,16 +219,6 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | BNN | -- | -- | 1.072 |
 
 
-### Women's Fertility Clinical Questionnaire
-See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation_klinikkskjema_versjonerabc_.pdf).
-
-| Version | Original | Period of use | Number of responses in file April 2026 |
-| -- | -- | -- | -- |
-| A | [Women's Fertility Clinical Questionnaire](PDF/MoBaQuestionnaires/noDef/UKF_Klinikkskjema_1A.pdf)| -- | 90 |
-| B | -- | -- | 244 |
-| C | -- | -- | 151 |
-
-
 ### Women's Fertility Participation Questionnaire
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_deltakerskjema_wf_versjonab.pdf).
 
@@ -239,12 +229,22 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 | C | -- | -- | 182 |
 
 
-### Young women's health and fertility and Young men's health and fertility Participation Ques
+### Young women's health and fertility and Young men's health and fertility Participation Quesstionnaire
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/ferdig_deltagerskjema_instrument-documentation.pdf).
 
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 1011 |
+| A | [Young women's health and fertility and Young men's health and fertility Participation Questionnaire](PDF/MoBaQuestionnaires/noDef/UKHF_Deltakerskjema_2A.pdf) | -- | 1011 |
+
+
+### Women's Fertility Clinical Questionnaire
+See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation_klinikkskjema_versjonerabc_.pdf).
+
+| Version | Original | Period of use | Number of responses in file April 2026 |
+| -- | -- | -- | -- |
+| A | [Women's Fertility Clinical Questionnaire](PDF/MoBaQuestionnaires/noDef/UKF_Klinikkskjema_1A.pdf)| -- | 90 |
+| B | -- | -- | 244 |
+| C | -- | -- | 151 |
 
 
 ### Young women's health and fertility Clinical form
