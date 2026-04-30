@@ -13,7 +13,7 @@
     - _[1.11. QF2, Father's questionnaire no. 2](#qf2-fathers-questionnaire-no-2)_
     - _[1.12. Q-Youth-diet, Youth Diet questionnaire](#youth-diet-questionnaire--q-youth-diet)_
     - _[1.13. 18-Year Questionnaire](#18-year-questionnaire)_
-    - _[1.14. 19 år](#19-år)_
+    - _[1.14. 19 år](#19-years-questionnaire)_
     - _[1.15. 20-years Questionnaire](#20-years-questionnaire)_
     - _[1.16. 45 år mor](#45-år-mor)_
     - _[1.17. 45 år far](#45-år-far)_
