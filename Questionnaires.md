@@ -214,7 +214,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | [45-years Questionnaire, Father, ver. A](PDF/MoBaQuestionnaires/noDef/45aar_far | -- | 514 |
+| A | [45-years Questionnaire, Father, ver. A](PDF/MoBaQuestionnaires/noDef/45aar_far) | -- | 514 |
 | BBM | -- | -- | 14.641 |
 | BNN | -- | -- | 1.072 |
 
@@ -224,7 +224,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 
 | Version | Original | Period of use | Number of responses in file April 2026 |
 | -- | -- | -- | -- |
-| A | [Women's Fertility Clinical Questionnaire]( | -- | 90 |
+| A | [Women's Fertility Clinical Questionnaire](PDF/MoBaQuestionnaires/noDef/UKF_Klinikkskjema_1A.pdf)| -- | 90 |
 | B | -- | -- | 244 |
 | C | -- | -- | 151 |
 
