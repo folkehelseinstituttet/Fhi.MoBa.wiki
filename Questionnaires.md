@@ -42,9 +42,9 @@ Distributed to mother in invitation package 3 weeks before Ultrasound appointmen
 
 | Version  | Original | English translation | Annotated | Variable labels | Period of use | Number of responses in file per January 2019| 
 | -- | -- | -- | -- | -- | -- | -- | 
-| Father A | [Far A](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
-| Father B/C* | [Far B/C](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarC.pdf)  | | | [FarB/C.pdf](PDF/MoBaQuestionnaires/withDef/FarBC_def.pdf) | 06.2001 - 11.2005 | 42.744 | 
-| Father D/E | [Far D/E](folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarD_FarE.pdf) | [Father D/E.pdf](PDF/MoBaQuestionnaires/English/FatherD.pdf) | [Far D/E.pdf](PDF/MoBaQuestionnaires/Annotated/FATHER_annotated_English.pdf) | [Far D/E.pd](PDF/MoBaQuestionnaires/withDef/FarDE_def.pdf)  | 11.2005 - 01.2009 | 34.498 |  
+| Father A | [Far A](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarA.pdf) |  |  |  | 09.2000 - 05.2001  | Not included | 
+| Father B/C* | [Far B/C](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarC.pdf)  | | | [FarB/C.pdf](PDF/MoBaQuestionnaires/withDef/FarBC_def.pdf) | 06.2001 - 11.2005 | 42.744 | 
+| Father D/E | [Far D/E](/folkehelseinstituttet/Fhi.MoBa/wiki/PDF/MoBaQuestionnaires/noDef/FarD_FarE.pdf) | [Father D/E.pdf](PDF/MoBaQuestionnaires/English/FatherD.pdf) | [Far D/E.pdf](PDF/MoBaQuestionnaires/Annotated/FATHER_annotated_English.pdf) | [Far D/E.pd](PDF/MoBaQuestionnaires/withDef/FarDE_def.pdf)  | 11.2005 - 01.2009 | 34.498 |  
  
  _*Only minor changes in question formulation_
 
