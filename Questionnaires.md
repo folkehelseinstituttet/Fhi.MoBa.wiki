@@ -205,24 +205,24 @@ See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/s
 | Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 699 |
-| BBM | -- | -- | 23226 |
-| BNN | -- | -- | 1864 |
+| BBM | -- | -- | 23.226 |
+| BNN | -- | -- | 1.864 |
 
 
 ### 45 år far
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument_documentation_men_45years.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 19.05.2023 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 519 |
-| BBM | -- | -- | 14694 |
-| BNN | -- | -- | 1076 |
+| A | -- | -- | 514 |
+| BBM | -- | -- | 14.641 |
+| BNN | -- | -- | 1.072 |
 
 
 ### Women's Fertility Clinical Questionnaire
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/instrument-documentation_klinikkskjema_versjonerabc_.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 28.08.2025 |
+| Version | Original | Period of use | Number of responses in file April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 90 |
 | B | -- | -- | 244 |
@@ -232,7 +232,7 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 ### Women's Fertility Participation Questionnaire
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_deltakerskjema_wf_versjonab.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 14.10.2024 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 91 |
 | B | -- | -- | 218 |
@@ -242,30 +242,30 @@ See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f
 ### Young women's health and fertility and Young men's health and fertility Participation Ques
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/ferdig_deltagerskjema_instrument-documentation.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 08.01.2026 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
-| A | -- | -- | 898 |
+| A | -- | -- | 1011 |
 
 
 ### Young women's health and fertility Clinical form
 See [Instrument documentation](https://www.fhi.no/contentassets/1016188d845f4c5f8fa57266c454ad8c/id_ukf_klinikkskjema_v2a2b2c.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 22.12.2025 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 107 |
 | B | -- | -- | 133 |
-| C | -- | -- | 199 |
-| D | -- | -- | 43 |
+| C | -- | -- | 198 |
+| D | -- | -- | 104 |
 
 
 ### Young men's health and fertility Clinical form
 See [Instrument documentation](https://www.fhi.no/globalassets/dokumenterfiler/studier/den-norske-mor-far-og-barn--undersokelsenmoba/instrumentdokumentasjon/id_umf_klinikkskjema_v2a2b2c_maat.pdf).
 
-| Version | Original | Period of use | Number of responses in file per 18.12.2025 |
+| Version | Original | Period of use | Number of responses in file per April 2026 |
 | -- | -- | -- | -- |
 | A | -- | -- | 38 |
 | B | -- | -- | 85 |
-| C | -- | -- | 238 |
+| C | -- | -- | 356 |
 
 
 ### Helse og svangerskap
